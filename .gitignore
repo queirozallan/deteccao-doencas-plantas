@@ -1,0 +1,27 @@
+# Ambiente
+.venv/
+__pycache__/
+*.py[cod]
+
+# Dataset
+data/raw/*
+!data/raw/.gitkeep
+
+# Dados processados
+data/processed/*.csv
+data/processed/classes.txt
+
+# Modelos e relatórios gerados
+models/*
+!models/.gitkeep
+!models/plant_disease_model.keras
+reports/*
+!reports/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
