@@ -122,31 +122,3 @@ detector-doencas-folhas/
 └── reports/
 ```
 
-## 11. Como explicar na apresentação
-
-**Problema:** doenças em plantas podem prejudicar a produção e a identificação manual depende da observação humana.
-
-**Solução:** criar um modelo de visão computacional que aprende padrões visuais das folhas e classifica a imagem.
-
-**IA:** MobileNetV2 com transfer learning.
-
-**Dados:** imagens do PlantVillage organizadas por classe.
-
-**Avaliação:** acurácia, precision, recall, F1-score e matriz de confusão usando um conjunto de teste separado.
-
-**Interface:** Streamlit permite enviar a imagem e visualizar a previsão e as cinco maiores probabilidades.
-
-## 12. Limitações
-
-O resultado depende da qualidade e do tipo da imagem. Fotos muito diferentes das imagens usadas no treinamento podem gerar previsões incorretas.
-
-Este projeto é educacional e não substitui uma avaliação profissional de uma doença agrícola.
-
-## 13. Melhorias futuras
-
-- adicionar câmera diretamente no navegador;
-- mostrar informações sobre cada doença;
-- salvar histórico das análises;
-- criar API com FastAPI;
-- publicar online;
-- usar Grad-CAM para mostrar regiões da folha que influenciaram a decisão.
